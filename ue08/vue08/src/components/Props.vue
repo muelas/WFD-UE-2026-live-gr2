@@ -5,8 +5,7 @@ interface MyProps {
   note?: string;
 }
 
-defineProps<MyProps>();
-
+const props=defineProps<MyProps>();
 
 </script>
 
